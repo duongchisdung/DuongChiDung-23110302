@@ -1,0 +1,6 @@
+DANH SÁCH CHI TIÊU
+sữa chua: 50000.0 VND
+bánh đậu xanh: 15000.0 VND
+--------------------
+Tổng cộng: 65000.0 VND
+Món đắt nhất: sữa chua (50000.0 VND)
